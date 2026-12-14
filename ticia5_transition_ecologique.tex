@@ -1,0 +1,289 @@
+\documentclass[11pt,a4paper]{article}
+
+% ------------------------------------------------------------------
+% TICIA5 -- Transition écologique et énergétique (version actualisée)
+% Données mises à jour : NASA/JPL (2025), SDES/EDGAR (2025),
+% Haut Conseil pour le climat (2024-2025), PNUE (2024), NOAA (2025),
+% ADEME, ANAH.
+% Compilation : pdflatex ticia5_transition_ecologique.tex (2 fois)
+% ------------------------------------------------------------------
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[margin=2cm]{geometry}
+\usepackage{amsmath}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable}
+
+\definecolor{titrecolor}{RGB}{0,90,140}
+\definecolor{doccolor}{RGB}{230,240,248}
+
+\newtcolorbox{docbox}[1]{colback=doccolor,colframe=titrecolor,
+  title={\textbf{#1}},fonttitle=\bfseries,breakable}
+
+\setlist[itemize]{label=\textcolor{titrecolor}{$\blacktriangleright$}}
+
+\title{\textcolor{titrecolor}{\textbf{TICIA5 -- Transition écologique et énergétique}}}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+\vspace{-2cm}
+
+\begin{center}
+\textit{Le dérèglement climatique entraîne des risques sanitaires ou environnementaux
+qui peuvent être évalués, anticipés et réduits.}\\[6pt]
+\textbf{$\rightarrow$ Comment évaluer et limiter les risques liés au réchauffement climatique ?}
+\end{center}
+
+% ==================================================================
+\section*{Doc.~1 -- Évaluation des risques, prévention et transition écologique}
+
+Le \textbf{risque} correspond au produit des dommages causés par un phénomène et de
+la probabilité qu'il se produise :
+\begin{equation*}
+\text{risque} = \text{vulnérabilité} \times \text{aléa}
+\end{equation*}
+
+L'\textbf{aléa} caractérise un évènement susceptible de produire des dégâts, en prenant
+en compte le lieu et l'intensité du phénomène : par exemple l'aléa « un ouragan de
+classe 3 touche les Antilles françaises ».
+
+La \textbf{vulnérabilité} (ou enjeu) est le niveau de dommages (matériels ou humains)
+qui touchent une population : une forte densité de population sans construction
+parasismique présente une vulnérabilité importante.
+
+Des mesures de prévention sont mises en place pour atténuer ces risques. Elles prennent
+en compte :
+\begin{itemize}
+  \item des protections adaptées permettant de réduire la vulnérabilité d'un danger :
+        par exemple, la construction de bassins de rétention réduit les inondations ;
+  \item des prévisions pour anticiper les aléas, comme la surveillance de l'intensité
+        volcanique pour prévoir les éruptions.
+\end{itemize}
+
+La \textbf{transition écologique} désigne l'évolution des modèles de société en vue
+notamment de limiter les risques liés au changement climatique. Différents scénarios de
+transition écologique sont proposés, appuyés sur différentes hypothèses d'évolution des
+quantités de gaz à effet de serre (GES).
+
+% ==================================================================
+\begin{docbox}{Doc.~2 -- Vitesse d'élévation du niveau des mers (données actualisées)}
+\textbf{Données satellitaires NASA (1993--2024, missions TOPEX/Poseidon puis
+Sentinel-6 Michael Freilich) :}
+\begin{itemize}
+  \item le niveau moyen global des mers a monté d'environ \textbf{10~cm depuis 1993} ;
+  \item la vitesse d'élévation moyenne est passée d'environ \textbf{2,0~mm/an en 1993}
+        à \textbf{4,4~mm/an} en moyenne récente : elle a \textbf{plus que doublé} en
+        trois décennies ;
+  \item pour la seule année 2024, la hausse a atteint \textbf{5,9~mm/an}, une valeur
+        supérieure à la tendance attendue (4,3~mm/an), en partie à cause du passage
+        d'El~Niño et de la dilatation thermique des océans (année la plus chaude
+        enregistrée).
+\end{itemize}
+La hausse n'est pas uniforme : elle dépasse localement 8~mm/an (Indonésie, Pacifique
+occidental) et peut être localement négative (Baltique, zones en rebond post-glaciaire).
+\begin{flushright}\small Source : NASA/JPL, analyse du 13~mars 2025
+(\textit{sealevel.nasa.gov}).\end{flushright}
+\end{docbox}
+
+% ==================================================================
+\begin{docbox}{Doc.~3 -- La densité de la population humaine sur Terre (données actualisées)}
+\begin{itemize}
+  \item La population mondiale atteint environ \textbf{8,2 milliards d'habitants}
+        (2024, ONU) ;
+  \item environ \textbf{15\,\% de la population mondiale vit à proximité immédiate des
+        côtes} (moins de 50~km), dont près de \textbf{10\,\% à moins de 5~km} du
+        littoral -- soit plus de 800~millions de personnes exposées aux submersions ;
+  \item les densités maximales dépassent \textbf{20\,000~hab/km$^2$} dans certaines
+        mégapoles côtières (Macao, Singapour, Hong Kong, Bombay, Manila) ;
+  \item la « littoralisation » se poursuit : la population côtière mondiale augmente
+        plus vite que la population mondiale.
+\end{itemize}
+\begin{flushright}\small Sources : ONU, World Population Prospects 2024 ;
+The Conversation (2024), d'après data UNEP/GRID.\end{flushright}
+\end{docbox}
+
+% ==================================================================
+\section*{Doc.~4 -- Exemples d'impacts du changement climatique et d'adaptations
+possibles sur quelques cultures en France}
+
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\bfseries}p{1.6cm}|X|X|X|}
+\hline
+\textbf{Culture} & \textbf{Impact(s) positif(s)} & \textbf{Impact(s) négatif(s)} &
+\textbf{Adaptations possibles} \\ \hline
+Blé &
+Raccourcissement du cycle de culture limitant le risque de gel d'épis et le stress
+hydrique ; augmentation du nombre de grains pour un grand nombre de sites &
+Diminution du confort hydrique ; augmentation des risques d'échaudage\textsuperscript{*}
+dans les cultures septentrionales &
+Avancée des semis ou choix de variétés précoces \\ \hline
+Maïs &
+Aucun &
+Raccourcissement de la période de croissance des grains ; besoins d'irrigation
+accrus ; baisse des rendements &
+Intégration du maïs au sein d'une rotation céréalière ; relocalisation des cultures
+(nouvelles zones au nord, au nord-est ou en altitude) \\ \hline
+Colza &
+Diminution puis disparition des risques de gel pendant l'hiver dans le nord-est et le
+centre-est : la culture dans ces régions devient possible &
+Difficulté d'installation des cultures ; déficit en azote &
+Utilisation de variétés à montaison\textsuperscript{*} rapide ; retardement des semis
+et irrigation ponctuelle \\ \hline
+Vigne &
+Progression des sites viticoles vers le nord &
+Avancée du cycle de culture (de l'ordre de 2 semaines), avec des conséquences négatives
+sur la qualité du raisin &
+Évolution des techniques de culture (coteaux exposés au nord) ; modifications des choix
+de variétés \\ \hline
+\end{tabularx}
+
+\medskip
+{\small Échaudage : diminution de la masse et de la qualité des grains de blé sous
+l'effet d'une chaleur excessive.\\
+Montaison : augmentation de la longueur de la tige avant développement des fleurs.}
+
+\begin{flushright}\small D'après Réseau Action Climat ; actualisé d'après INRAE et
+l'Observatoire des impacts du changement climatique (2023--2024).\end{flushright}
+
+% ==================================================================
+\begin{docbox}{Doc.~5 -- Quelques chiffres actualisés\ldots}
+\begin{itemize}
+  \item \textbf{États-Unis} : selon la NOAA, l'année 2024 a compté
+        \textbf{27 évènements météorologiques extrêmes} ayant causé chacun plus d'un
+        milliard de dollars de dommages, pour un total d'environ
+        \textbf{183 milliards de dollars} de pertes (ouragans Helene et Milton, tornades,
+        sécheresses, incendies) ; les ouragans Helene et Milton totalisent à eux seuls
+        plus de 100 milliards de dollars.
+  \item À l'échelle mondiale, les pertes liées aux évènements météo-climatiques
+        extrêmes dépassent régulièrement \textbf{200 milliards de dollars par an}
+        (WMO/Munich Re, 2024).
+  \item \textbf{Pays en développement} : le PNUE estime les \textbf{coûts actuels
+        d'adaptation} entre \textbf{215 et 387 milliards de dollars par an}
+        (\textit{Adaptation Gap Report 2024}), un ordre de grandeur bien supérieur aux
+        50 milliards de dollars/an estimés par Oxfam en 2014.
+\end{itemize}
+\begin{flushright}\small Sources : NOAA NCEI (2025) ; PNUE (2024) ; WMO (2024).\end{flushright}
+\end{docbox}
+
+% ==================================================================
+\begin{docbox}{Doc.~6 -- Extrait du rapport annuel du Haut Conseil pour le climat
+(données actualisées)}
+« Les émissions brutes de GES de la France ont atteint \textbf{373 Mt~CO$_2$éq en 2023},
+en baisse de 5,8\,\% par rapport à 2022 et de 31\,\% par rapport à 1990. Mais le
+\textbf{deuxième budget carbone (2019--2023) a été dépassé}, et la baisse moyenne
+d'environ \textbf{1,9\,\% par an} observée sur la période 2019--2022 est \textbf{près de
+deux fois trop lente} au regard du rythme nécessaire (~4,4\,\% par an) pour atteindre
+les objectifs de la SNBC~3 et la neutralité carbone en 2050. »
+\begin{flushright}\small D'après Haut Conseil pour le climat, rapport annuel 2024
+\textit{« Tenir le cap de la décarbonation, protéger la population »} et rapport
+annuel 2025.\end{flushright}
+\end{docbox}
+
+% ==================================================================
+\section*{Doc.~7 -- L'origine des pertes thermiques dans une maison mal isolée}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Poste de déperdition} & \textbf{Part des pertes (ADEME)} & \textbf{Représentation} \\
+\midrule
+Toiture non isolée          & 25 à 30\,\% & \rule{4.0cm}{8pt} \\
+Murs minces                 & 20 à 25\,\% & \rule{3.4cm}{8pt} \\
+Air renouvelé (ventilation) & 20 à 25\,\% & \rule{3.4cm}{8pt} \\
+Vitres simples (fenêtres)   & 10 à 15\,\% & \rule{2.0cm}{8pt} \\
+Sols                        & 7 à 10\,\%  & \rule{1.3cm}{8pt} \\
+Ponts thermiques            & 5 à 10\,\%  & \rule{1.0cm}{8pt} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{flushright}\small D'après ADEME (chiffres 2023--2024).\end{flushright}
+
+% ==================================================================
+\section*{Doc.~8 -- Bilan comptable d'une opération de rénovation thermique
+(données actualisées)}
+
+\textbf{Exemple historique (maison ancienne de 100~m$^2$, données Enertech 2014) :}
+investissement de 30\,000~\texteuro{} ; baisse de la consommation : électricité
+$-10$~kWh/m$^2$/an, gaz $-200$~kWh/m$^2$/an ; avec une hausse du prix de l'énergie
+de 6 à 7\,\% par an, gain net d'environ 29\,000~\texteuro{} sur 20 ans, investissement
+amorti en 12 ans.
+
+\medskip
+\textbf{Données actualisées (2024--2026) :}
+\begin{itemize}
+  \item une rénovation d'ampleur d'une maison de 100~m$^2$ coûte aujourd'hui
+        \textbf{40\,000 à 60\,000~\texteuro{}} en moyenne, dont une partie financée par les
+        aides publiques (MaPrimeRénov', CEE, éco-PTZ) ; le coût moyen constaté par
+        l'ANAH pour une rénovation d'ampleur dépasse \textbf{48\,000~\texteuro{}}, avec une
+        aide moyenne supérieure à \textbf{20\,000~\euro{}};
+  \item une rénovation performante vise une consommation inférieure à
+        \textbf{100~kWh/m$^2$/an} (étiquette A ou B), contre 250 à 350~kWh/m$^2$/an
+        pour une maison ancienne non rénovée (« passoire thermique » : environ 5~millions
+        de logements en France en 2024) ;
+  \item l'interdiction d'installation des chaudières au fioul (2022) et la hausse des
+        prix de l'énergie depuis 2021 raccourcissent le temps de retour sur
+        investissement (8 à 12 ans selon les scénarios, ADEME).
+\end{itemize}
+\begin{flushright}\small D'après Enertech (2014) ; ANAH (2024) ; ADEME (2024).\end{flushright}
+
+% ==================================================================
+\section*{Doc.~9 -- Émissions de gaz à effet de serre dans quelques pays d'Europe
+(données actualisées)}
+
+Du fait de l'importante contribution du nucléaire en France, les marges de réduction
+sont moins rapides que dans les pays produisant leur électricité avec du charbon.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Pays} & \multicolumn{2}{c}{\textbf{Émissions par habitant} (t CO$_2$éq/hab)} &
+\textbf{Évolution} \\
+ & \textbf{1990} & \textbf{2024} & \textbf{1990--2024} \\
+\midrule
+Allemagne   & 15,6 & 8,1 & $-48\,\%$ \\
+France      &  9,2 & 5,7 & $-38\,\%$ \\
+Italie      &  8,9 & 6,3 & $-29\,\%$ \\
+Suède       &  8,6 & 5,1 & $-40\,\%$ \\
+Royaume-Uni & 13,5 & 5,6 & $-58\,\%$ \\
+\midrule
+Monde       &  6,1 & 6,5 & $+7\,\%$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+{\small Suède : données EDGAR 2024 ; pour les quatre autres pays, SDES d'après EDGAR
+(2025), Banque mondiale (2026). Le Royaume-Uni, fort du remplacement du charbon par le
+gaz puis les énergies renouvelables, présente désormais la plus forte baisse. La France,
+grâce au nucléaire, partait d'un niveau déjà bas en 1990, ce qui limite ses marges de
+réduction rapides.}
+
+% ==================================================================
+\section*{Questions}
+
+\begin{enumerate}
+  \item \textbf{APRÈS avoir rappelé ce qu'est un risque}, présenter quelques risques
+        liés au changement climatique pour les humains.
+  \item \textbf{APRÈS avoir rappelé ce qu'est une mesure d'atténuation}, présenter
+        quelques stratégies d'atténuation et discuter de leur efficacité et/ou de leur
+        mise en œuvre.
+  \item \textbf{APRÈS avoir rappelé ce qu'est l'adaptation}, présenter et discuter
+        quelques stratégies d'adaptation concernant l'agriculture en France.
+  \item Commenter les conséquences du réchauffement climatique prévues sur l'économie.
+        D'après vos connaissances, citer des événements météorologiques extrêmes dont
+        la fréquence pourrait augmenter aux États-Unis.
+\end{enumerate}
+
+\end{document}
