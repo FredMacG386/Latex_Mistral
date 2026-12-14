@@ -1,0 +1,527 @@
+\documentclass[11pt,a4paper]{article}
+
+% ------------------------------------------------------------------
+% Enseignement scientifique - Terminale - Theme Sante
+% Le dereglement climatique entraine des risques sanitaires ou
+% environnementaux qui peuvent etre evalues, anticipes et reduits
+% Fiche eleve + Fiche enseignant
+% Compilation : pdflatex (x2 pour les references)
+% ------------------------------------------------------------------
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage{hyperref}
+
+\newcommand{\degC}{\,\textdegree C}
+\newcommand{\src}[1]{\footnote{\emph{Source :} #1}}
+
+\hypersetup{colorlinks=true, urlcolor=blue!60!black, linkcolor=black}
+
+\title{\textbf{Le dérèglement climatique entraîne des risques sanitaires\\
+ou environnementaux qui peuvent être évalués, anticipés et réduits}\\[4pt]
+\large Enseignement scientifique -- Terminale -- Thème \og Santé \fg{}}
+\author{Fiche élève + Fiche enseignant}
+\date{}
+
+\begin{document}
+
+\maketitle
+\vspace{-1cm}
+
+\begin{center}
+\fbox{\parbox{0.85\textwidth}{\centering
+\textbf{Problématique :} Comment évaluer et limiter les risques liés au
+réchauffement climatique ?}}
+\end{center}
+
+% ==================================================================
+\part*{Fiche élève}
+% ==================================================================
+
+\section*{1. Ce que je dois savoir et savoir faire}
+
+\begin{itemize}
+  \item Identifier des risques sanitaires et environnementaux liés au
+        dérèglement climatique ;
+  \item Comprendre la notion de risque (aléa, vulnérabilité, exposition) et sa
+        caractérisation (probabilité d'occurrence et gravité) ;
+  \item Distinguer \textbf{atténuation} (réduction des émissions de gaz à effet
+        de serre) et \textbf{adaptation} (réduction de la vulnérabilité) ;
+  \item Analyser des stratégies de prévention et de gestion des risques.
+\end{itemize}
+
+% ------------------------------------------------------------------
+\section*{2. Activité 1 --- Un aléa devient un risque}
+
+\subsection*{Documents}
+
+\paragraph{Document 1 --- Quelques définitions.}
+\begin{itemize}
+  \item \emph{Aléa :} phénomène naturel ou d'origine humaine susceptible de
+        causer des dommages (canicule, inondation, sécheresse, tempête\ldots).
+  \item \emph{Vulnérabilité :} fragilité d'une société, d'une population ou
+        d'un milieu face à cet aléa.
+  \item \emph{Exposition :} présence de populations ou d'enjeux (personnes,
+        habitations, cultures) dans la zone touchée par l'aléa.
+  \item \emph{Risque :} résultat de la combinaison
+        \[
+          \text{Risque} = \text{Aléa} \times \text{Vulnérabilité}
+          \times \text{Exposition}.
+        \]
+        Un aléa fort sur une zone inhabitée ne constitue pas un risque majeur.
+  \item La caractérisation d'un risque combine la \textbf{probabilité} de
+        survenue de l'événement et la \textbf{gravité} de ses conséquences.
+\end{itemize}
+
+\paragraph{Document 2 --- Évolution de la fréquence des événements extrêmes en
+France.}
+Sur les 43 vagues de chaleur recensées en France depuis 1947, seulement 9 ont eu
+lieu avant 1989, contre 33 entre 1989 et 2022 : il y a eu plus de 3 fois plus de
+vagues de chaleur au cours des 35 dernières années que durant les 35 années
+précédentes, et 25 d'entre elles (soit plus de la moitié) après 2000. D'ici le
+milieu du siècle, les vagues de chaleur devraient être \textbf{deux fois plus
+nombreuses} que sur la période 1976--2005. En fin de siècle, dans un scénario
+\og sans politique climatique \fg{} (scénario RCP~8.5), elles pourraient
+survenir \textbf{trois années sur quatre} au c\oe ur de l'été et se produire de
+mai à octobre.\src{Météo-France, \og Changement climatique : des canicules deux
+fois plus fréquentes d'ici 2050 \fg{},
+\url{https://meteofrance.com/actualites/changement-climatique-des-canicules-deux-fois-plus-frequentes-dici-2050} ;
+voir aussi l'application interactive \emph{Climat HD},
+\url{https://meteofrance.com/climat-hd} et le centre de ressources national,
+\url{https://www.adaptation-changement-climatique.gouv.fr/comprendre/enjeux/climat-futur-en-france-attend-en-2050-et-2100}}
+
+\begin{figure}[h]
+  \centering
+  \begin{tikzpicture}
+    \begin{axis}[
+        ybar, bar width=1.6cm,
+        width=0.75\textwidth, height=6cm,
+        ylabel={Nombre de vagues de chaleur recensées},
+        symbolic x coords={1947--1988, 1989--2022},
+        xtick=data, ymin=0,
+        nodes near coords,
+        title={Vagues de chaleur en France métropolitaine (depuis 1947)},
+      ]
+      \addplot coordinates {(1947--1988,9) (1989--2022,33)};
+    \end{axis}
+  \end{tikzpicture}
+  \caption{Sur 43 vagues de chaleur recensées depuis 1947, 25 ont eu lieu après
+  2000. D'ici 2050, elles devraient être deux fois plus nombreuses qu'en
+  1976--2005 ; en fin de siècle (scénario RCP~8.5), elles pourraient survenir
+  trois années sur quatre.}
+  \emph{Source : d'après Météo-France,
+  \url{https://meteofrance.com/actualites/changement-climatique-des-canicules-deux-fois-plus-frequentes-dici-2050}.}
+\end{figure}
+
+\paragraph{Document 3 --- Carte de l'aléa inondation et de l'exposition.}
+La cartographie officielle des risques (cartes réglementaires des plans de
+prévention des risques d'inondation, cartographie des Territoires à Risque
+Important d'inondation) montre que les zones inondables recouvrent une grande
+partie du territoire, souvent en superposition avec les zones les plus denses
+(vallées urbanisées, littoral méditerranéen et atlantique).\src{GéoRisques,
+cartes interactives officielles par commune,
+\url{https://www.georisques.gouv.fr/cartes-interactives} ; cartographie des TRI
+téléchargeable sur \url{https://www.data.gouv.fr/reuses/cartographie-des-zones-inondables-des-territoires-a-risque-important-dinondation-tri}}
+\emph{(Carte à projeter ou à capturer : chercher votre commune sur GéoRisques.)}
+
+\subsection*{Questions}
+
+\begin{enumerate}
+  \item Citez trois types d'aléas dont la fréquence ou l'intensité augmente
+        avec le dérèglement climatique.
+  \item Pourquoi une même inondation peut-elle être un drame dans une ville et
+        sans conséquence dans une zone déserte ?
+  \item Appliquez la formule du risque : comparez le risque lié à la submersion
+        marine dans deux communes côtières, l'une densément peuplée et
+        urbanisée en bas de plage, l'autre peu peuplée avec une dune de
+        protection intacte.
+  \item Recopiez et complétez le tableau : pour chaque aléa, indiquez un
+        exemple de vulnérabilité et d'exposition qui l'aggrave.
+
+  \begin{center}
+  \begin{tabularx}{0.9\textwidth}{|l|X|X|}
+    \hline
+    \textbf{Aléa} & \textbf{Vulnérabilité aggravante} &
+    \textbf{Exposition aggravante} \\ \hline
+    Canicule   & & \\ \hline
+    Inondation & & \\ \hline
+    Sécheresse & & \\ \hline
+  \end{tabularx}
+  \end{center}
+\end{enumerate}
+
+% ------------------------------------------------------------------
+\section*{3. Activité 2 --- Les risques sanitaires du dérèglement climatique}
+
+\subsection*{Documents}
+
+\paragraph{Document 4 --- Canicules et santé.}
+En France, la canicule d'août 2003 a causé environ 15\,000 décès en excès,
+surtout chez les personnes âgées, les nourrissons, les personnes isolées ou
+atteintes de maladies chroniques. Le corps régule sa température par la
+transpiration ; cette régulation devient inefficace au-delà de certains couples
+température/humidité. Le plan national Canicule (vigilance
+verte/jaune/orange/rouge) a été créé en réponse.
+
+\paragraph{Document 5 --- Maladies à transmission vectorielle.}
+Les moustiques \emph{Aedes albopictus} (moustique tigre), vecteurs du
+chikungunya, de la dengue et du Zika, se sont installés dans le sud de la France
+à partir de 2004 et colonisent aujourd'hui la majorité du territoire. Le
+réchauffement et l'humidité favorisent leur prolifération et allongent la saison
+de transmission.
+
+\paragraph{Document 6 --- Qualité de l'air.}
+Les épisodes de pollution à l'ozone et aux particules fines s'aggravent lors des
+vagues de chaleur : l'ozone se forme sous l'effet du rayonnement solaire et de la
+chaleur. Les feux de forêt, dont les feux hors saison de plus en plus fréquents,
+émettent des fumées chargées de particules fines (PM2.5) affectant les voies
+respiratoires : le changement climatique rend plus difficile les progrès de la
+qualité de l'air obtenus par ailleurs.\src{Citepa, \og Le changement climatique
+complique, voire invalide les efforts d'amélioration de la qualité de l'air \fg{},
+\url{https://www.citepa.org/le-changement-climatique-complique-voire-invalide-les-efforts-damelioration-de-la-qualite-de-lair/} ;
+Airparif, prévision et vigilance qualité de l'air,
+\url{https://www.airparif.fr/surveiller-la-pollution/la-prevision} ; franceinfo,
+\og Pollution de l'air : les particules fines issues des incendies \fg{},
+\url{https://www.radiofrance.fr/franceinfo/podcasts/les-documents-franceinfo/pollution-de-l-air-les-particules-fines-issues-des-incendies-un-risque-pour-la-sante-7024700}}
+\emph{(Cartes de vigilance qualité de l'air du jour à capturer sur
+\url{https://www.airparif.fr/surveiller-la-pollution/la-prevision}.)}
+
+\paragraph{Document 7 --- Eau et alimentation.}
+Sécheresses et inondations favorisent la contamination des eaux (bactéries,
+cyanotoxines) et affectent les rendements agricoles, avec des conséquences
+nutritionnelles et économiques. Les scénarios du GIEC indiquent une aggravation
+du déficit d'eau en France, particulièrement en Méditerranée et dans le sud-ouest,
+compromettant certaines cultures et augmentant la tension sur la ressource en eau
+potable.\src{INRAE, \og Quelles menaces pour l'agriculture et l'alimentation ? \fg{},
+\url{https://www.inrae.fr/dossiers/changement-climatique-comment-faire-face-aux-nouveaux-risques/quelles-menaces-lagriculture-lalimentation}
+; INRAE, \emph{Sécheresse et agriculture : réduire la vulnérabilité de
+l'agriculture à un risque}, synthèse,
+\url{https://www.inrae.fr/sites/default/files/pdf/synthese-72-pages.pdf} ; GIEC,
+\emph{Le changement climatique et l'eau}, document technique,
+\url{https://www.ipcc.ch/site/assets/uploads/2018/03/climate-change-water-fr.pdf}}
+\emph{(Graphiques de rendements et cartes des déficits d'eau à extraire du
+rapport INRAE, chapitres 2--3.)}
+
+\subsection*{Questions}
+
+\begin{enumerate}
+  \item Quelles populations sont les plus vulnérables lors d'une canicule ?
+        Justifiez physiologiquement.
+  \item Expliquez pourquoi le dérèglement climatique favorise l'installation de
+        maladies jusqu'ici tropicales en France.
+  \item Reliez chaque risque sanitaire au mécanisme climatique qui le favorise :
+
+  \begin{center}
+  \begin{tabularx}{0.9\textwidth}{|X|X|}
+    \hline
+    \textbf{Risque sanitaire} & \textbf{Mécanisme du dérèglement climatique} \\
+    \hline
+    Coup de chaleur & Prolifération de vecteurs (moustiques) \\ \hline
+    Maladies vectorielles & Concentration d'ozone et de particules lors des
+    fortes chaleurs \\ \hline
+    Troubles respiratoires & Effet combiné température élevée + humidité \\ \hline
+  \end{tabularx}
+  \end{center}
+
+  \item Pourquoi peut-on dire que \og le climat est un déterminant de santé
+        publique \fg{} ?
+\end{enumerate}
+
+% ------------------------------------------------------------------
+\section*{4. Activité 3 --- Anticiper et réduire : atténuer ou s'adapter ?}
+
+\subsection*{Documents}
+
+\paragraph{Document 8 --- Deux stratégies complémentaires.}
+\begin{itemize}
+  \item \emph{Atténuation :} réduire les causes, c'est-à-dire limiter les
+        émissions de gaz à effet de serre (transition énergétique, sobriété,
+        puits de carbone). Elle agit à l'échelle mondiale et sur le long terme.
+  \item \emph{Adaptation :} réduire la vulnérabilité et l'exposition face aux
+        effets déjà inévitables (plans canicule, cartes de zones inondables,
+        végétalisation des villes, choix de cultures résistantes à la
+        sécheresse\ldots). Elle agit à l'échelle locale.
+\end{itemize}
+
+\paragraph{Document 9 --- Le plan Canicule.}
+Niveaux de vigilance météo, registre des personnes fragiles dans les mairies,
+ouverture de salles rafraîchies, appels aux personnes isolées, messages de
+prévention (boire, se rafraîchir, éviter les sorties aux heures chaudes).
+
+\paragraph{Document 10 --- Prévention des inondations.}
+PPRI (plans de prévention des risques d'inondation : zones inconstructibles),
+barrages écrêteurs de crues, rétention d'eau en ville, alertes Vigicrues,
+culture du risque (exercices, repères de crues).
+
+\paragraph{Document 11 --- La \og courbe en ciseaux \fg{} du GIEC.}
+Le GIEC présente le risque climatique comme la combinaison de l'aléa, de la
+vulnérabilité et de l'exposition (figure~SPM.5 de son rapport de synthèse) :
+plus l'atténuation est faible, plus le réchauffement est fort, et plus les
+coûts de l'adaptation augmentent. Au-delà d'un certain niveau de réchauffement,
+certaines adaptations deviennent impossibles (montée des eaux, limites
+physiologiques à l'humidité extrême) : les deux courbes forment des
+\og ciseaux \fg{}.\src{GIEC, \emph{Rapport de synthèse AR5}, résumé pour les
+décideurs (figure SPM.5),
+\url{https://www.ipcc.ch/site/assets/uploads/2018/02/AR5_SYR_FINAL_SPM_fr.pdf}
+; CDC Climat Recherche (I4CE), \emph{Les enjeux de l'adaptation aux changements
+climatiques}, Étude Climat n°~21,
+\url{https://www.i4ce.org/wp-content/uploads/2022/07/10-04-Etude-Climat-n%C2%B021-Les-enjeux-de-ladaptation-aux-changements-climatiques_CDC-Climat-Recherche-1.pdf}
+; GIEC, \emph{Réchauffement planétaire de 1,5~\degC}, résumé,
+\url{https://www.ipcc.ch/site/assets/uploads/sites/2/2019/09/SR15_Summary_Volume_french.pdf}}
+
+\begin{figure}[h]
+  \centering
+  \begin{tikzpicture}
+    \begin{axis}[
+        width=0.8\textwidth, height=7cm,
+        xlabel={Réchauffement planétaire (\degC)},
+        ylabel={Coûts / difficultés (unités arbitraires)},
+        xmin=0, xmax=5, ymin=0,
+        axis lines=left,
+        title={La \og courbe en ciseaux \fg{} : atténuation et adaptation},
+        legend pos=north west,
+      ]
+      \addplot[thick, blue, domain=0:5, samples=40] {x^2/5};
+      \addlegendentry{Coût de l'adaptation nécessaire}
+      \addplot[thick, red, dashed, domain=0:5, samples=40] {3 - x/2};
+      \addlegendentry{Effort d'atténuation qui réduit le réchauffement}
+      \addplot[dotted, gray] coordinates {(4.5,0) (4.5,5)}
+        node[pos=0.9, right, font=\scriptsize, black] {limites de l'adaptation};
+    \end{axis}
+  \end{tikzpicture}
+  \caption{Moins on atténue, plus l'adaptation coûte cher, jusqu'à des limites
+  physiques et sociales au-delà desquelles elle devient impossible. Les deux
+  stratégies sont complémentaires et indissociables.}
+  \emph{Schéma d'après la figure SPM.5 du GIEC (rapport de synthèse AR5) ;
+  voir la figure originale :
+  \url{https://www.ipcc.ch/site/assets/uploads/2018/02/AR5_SYR_FINAL_SPM_fr.pdf}.}
+\end{figure}
+
+\subsection*{Questions}
+
+\begin{enumerate}
+  \item Classez les mesures suivantes en atténuation ou en adaptation :
+        végétaliser une ville ; isoler thermiquement les bâtiments ; créer un
+        registre des personnes âgées en mairie ; développer les transports en
+        commun ; construire sur pilotis ; interdire de construire en zone
+        inondable.
+  \item Le plan Canicule ne peut pas empêcher une canicule : pourquoi est-il
+        quand même efficace ? À quel niveau du triptyque
+        aléa/vulnérabilité/exposition agit-il ?
+  \item Expliquez l'image de la \og courbe en ciseaux \fg{}. Quelle conclusion
+        peut-on en tirer sur le rapport entre atténuation et adaptation ?
+  \item Proposez, pour votre commune, deux mesures d'atténuation et deux
+        mesures d'adaptation réalistes.
+\end{enumerate}
+
+% ------------------------------------------------------------------
+\section*{5. Synthèse à rédiger}
+
+Rédigez un paragraphe argumenté (15 lignes environ) répondant à la
+problématique : \textbf{Comment évaluer et limiter les risques liés au
+réchauffement climatique ?} Vous mobiliserez les notions d'aléa, de
+vulnérabilité, d'exposition, de probabilité et de gravité, un exemple de risque
+sanitaire, et vous distinguerez atténuation et adaptation.
+
+% ==================================================================
+\newpage
+\part*{Fiche enseignant}
+% ==================================================================
+
+\section*{Cadre}
+
+\begin{itemize}
+  \item \textbf{Thème :} Santé --- Le dérèglement climatique entraîne des
+        risques sanitaires ou environnementaux qui peuvent être évalués,
+        anticipés et réduits.
+  \item \textbf{Durée indicative :} 2 séances de 55--60 min (Activités 1--2 en
+        séance 1, Activité 3 + synthèse en séance 2).
+  \item \textbf{Liens avec le programme :} ce thème fait suite aux notions de
+        première (événements extrêmes, rayonnement et effet de serre, le climat
+        passé et futur) et mobilise les scénarios RCP/SSP du GIEC.
+\end{itemize}
+
+\subsection*{Matériel et préparations}
+\begin{itemize}
+  \item Vidéo courte d'introduction possible (reportage canicule ou inondation,
+        2--3 min).
+  \item Cartes Météo-France et DRIAS (climat futur en 2100 selon les
+        scénarios) : \url{https://meteofrance.com/changement-climatique/quel-climat-futur}
+        et \url{https://www.adaptation-changement-climatique.gouv.fr/comprendre/enjeux/climat-futur-en-france-attend-en-2050-et-2100}.
+  \item Figure SPM.5 du GIEC à extraire du PDF du résumé AR5 (voir Doc.~11).
+  \item Pour l'Activité 3 : deux post-its ou un tableau à deux colonnes
+        atténuation/adaptation pour le brainstorming final.
+  \item Option EMI : faire chercher par les élèves une alerte Vigicrue ou une
+        carte de vigilance canicule en temps réel
+        (\url{https://vigilance.meteofrance.fr}).
+\end{itemize}
+
+\subsection*{Déroulement et éléments de correction}
+
+\paragraph{Accroche (5 min).}
+Montrer deux images de la même ville à deux dates (l'une pendant une canicule,
+l'autre une inondation). Question : \og S'agit-il du même risque ? Comment le
+caractériser ? \fg{}
+
+\paragraph{Activité 1 (20 min) --- construire la notion de risque.}
+\begin{enumerate}
+  \item Canicules, inondations et crues éclair, sécheresses,
+        tempêtes/submersions marines (accepter aussi feux de forêt,
+        glissements de terrain).
+  \item Sans vulnérabilité ni exposition (pas d'enjeux humains ou matériels),
+        un aléa n'est pas un risque : le risque est une construction sociale
+        autour d'un aléa naturel.
+  \item Attendu : commune urbaine dense en bord de mer = aléa (submersion)
+        $\times$ forte vulnérabilité (habitat fragile, digues vieillissantes)
+        $\times$ forte exposition $\Rightarrow$ risque majeur ; commune peu
+        peuplée avec dune intacte = aléa identique mais vulnérabilité et
+        exposition faibles $\Rightarrow$ risque faible. Insister :
+        \textbf{l'aléa est le même, le risque diffère}.
+  \item Exemples attendus (non exhaustifs) pour le tableau du Doc.~1 :
+\end{enumerate}
+
+\begin{center}
+\begin{tabularx}{0.95\textwidth}{|l|X|X|}
+  \hline
+  \textbf{Aléa} & \textbf{Vulnérabilité aggravante} &
+  \textbf{Exposition aggravante} \\ \hline
+  Canicule & âges extrêmes, maladies chroniques, logements mal isolés,
+  précarité, isolement & densité urbaine, îlots de chaleur urbains \\ \hline
+  Inondation & absence de PPRI, réseaux d'alerte défaillants, bâti non adapté &
+  construction en zone inondable \\ \hline
+  Sécheresse & dépendance agricole à l'irrigation, sols appauvris &
+  agriculture intensive en zone déficitaire en eau, maisons sur sols argileux
+  (retrait-gonflement) \\ \hline
+\end{tabularx}
+\end{center}
+
+\paragraph{Activité 2 (20 min) --- les risques sanitaires.}
+\begin{enumerate}
+  \item Personnes âgées (thermorégulation moins efficace, sensation de soif
+        diminuée), nourrissons, personnes malades (cardiaques, respiratoires),
+        personnes isolées ou précaires, travailleurs en extérieur.
+  \item Le réchauffement rend les climats tempérés propices à la survie et à la
+        reproduction des vecteurs (moustiques) qui migrent vers le nord et
+        allongent leur période d'activité ; les pathogènes se développent plus
+        vite à température plus élevée.
+  \item Tableau corrigé : coup de chaleur $\rightarrow$ effet combiné
+        température + humidité ; maladies vectorielles $\rightarrow$
+        prolifération des moustiques ; troubles respiratoires $\rightarrow$
+        ozone et particules lors des fortes chaleurs.
+  \item Le climat conditionne directement (coup de chaleur) et indirectement
+        (vecteurs, eau, air, alimentation) l'état de santé des populations :
+        c'est un déterminant de santé au même titre que l'alimentation ou
+        l'environnement social. Ouverture possible vers la spécialité SVT ou
+        la SES.
+\end{enumerate}
+
+\paragraph{Activité 3 (25 min) --- anticiper et réduire.}
+\begin{enumerate}
+  \item Végétaliser une ville $\rightarrow$ \textbf{adaptation} (réduit l'îlot
+        de chaleur) ; isoler thermiquement $\rightarrow$ \textbf{atténuation}
+        (moins de chauffage, donc moins d'émissions) ; registre des personnes
+        âgées $\rightarrow$ \textbf{adaptation} ; transports en commun
+        $\rightarrow$ \textbf{atténuation} ; construire sur pilotis
+        $\rightarrow$ \textbf{adaptation} ; interdire de construire en zone
+        inondable $\rightarrow$ \textbf{adaptation} (réduit l'exposition).
+        Piège classique : l'isolation, souvent perçue comme adaptation, est une
+        mesure d'atténuation. Faire verbaliser le critère : une mesure
+        d'atténuation agit sur les \textbf{causes} (émissions de GES), une
+        mesure d'adaptation agit sur les \textbf{conséquences}.
+  \item Le plan Canicule ne réduit ni l'aléa ni la probabilité, mais il réduit
+        fortement la \textbf{vulnérabilité} et la \textbf{gravité} (alerte,
+        protection, prise en charge des plus fragiles). Un risque peut donc
+        être diminué sans agir sur l'aléa.
+  \item La \og courbe en ciseaux \fg{} (figure SPM.5 du GIEC, Doc.~11) montre
+        que les coûts de l'adaptation augmentent fortement avec le
+        réchauffement tandis que les efforts d'atténuation le réduisent : moins
+        on atténue, plus il faut s'adapter, jusqu'à des limites physiques et
+        sociales. Conclusion : les deux stratégies sont
+        \textbf{complémentaires et indissociables}.
+  \item Brainstorming : recueillir les propositions, les classer au tableau en
+        atténuation/adaptation, discuter leur faisabilité locale et leur coût.
+        Valoriser les mesures concrètes (composteur, ombriages,
+        désimperméabilisation d'une cour, plan de mobilité scolaire\ldots).
+\end{enumerate}
+
+\paragraph{Synthèse (10 min).}
+Rédaction en autonomie ou en binôme. Grille d'évaluation possible : 4 pts
+notions (aléa/vulnérabilité/exposition, probabilité/gravité, exemple
+sanitaire, atténuation vs adaptation) ; 2 pts structure ; 2 pts langue.
+
+\subsection*{Points de vigilance et prolongements}
+
+\begin{itemize}
+  \item \textbf{Éviter l'écoanxiété :} finir sur ce qui est maîtrisable (les
+        risques diminuent avec les politiques de prévention, cf. diminution des
+        surmortalités lors des canicules récentes en France comparées à 2003).
+  \item \textbf{Distinctions à consolider :} aléa $\neq$ risque $\neq$
+        catastrophe ; probabilité $\neq$ gravité (un événement rare mais très
+        grave --- rupture de barrage --- reste un risque majeur).
+  \item \textbf{Prolongements possibles :} cartes mentales de synthèse ; débat
+        mouvant \og Faut-il reconstruire dans les zones sinistrées ? \fg{} ;
+        lien avec le thème \og Économie, agriculture \fg{} (sécheresse et
+        alimentation) ; interdisciplinarité avec EMC (politiques publiques de
+        prévention) et SVT.
+  \item \textbf{Ressources :} site du GIEC (rapports de synthèse, figures
+        interactives), Météo-France (DRIAS, Climat HD), Santé publique France
+        (bulletins canicule), GéoRisques
+        (\url{https://www.georisques.gouv.fr} : cartes des risques par commune,
+        très engageant --- chaque élève cherche le risque de chez lui).
+\end{itemize}
+
+% ------------------------------------------------------------------
+\section*{Bibliographie (sources des documents)}
+
+\begin{enumerate}[label={[\arabic*]}]
+  \item Météo-France, \og Changement climatique : des canicules deux fois plus
+        fréquentes d'ici 2050 \fg{} (Doc.~2).
+        \url{https://meteofrance.com/actualites/changement-climatique-des-canicules-deux-fois-plus-frequentes-dici-2050}
+  \item Météo-France, \emph{Climat HD}, application interactive.
+        \url{https://meteofrance.com/climat-hd}
+  \item Centre de ressources pour l'adaptation au changement climatique,
+        \og Le climat futur en France : à quoi s'adapter en 2050 et 2100 ? \fg{}.
+        \url{https://www.adaptation-changement-climatique.gouv.fr/comprendre/enjeux/climat-futur-en-france-attend-en-2050-et-2100}
+  \item GéoRisques, cartes interactives des risques par commune (Doc.~3).
+        \url{https://www.georisques.gouv.fr/cartes-interactives}
+  \item data.gouv.fr, cartographie des zones inondables des TRI.
+        \url{https://www.data.gouv.fr/reuses/cartographie-des-zones-inondables-des-territoires-a-risque-important-dinondation-tri}
+  \item Citepa, \og Le changement climatique complique les efforts
+        d'amélioration de la qualité de l'air \fg{} (Doc.~6).
+        \url{https://www.citepa.org/le-changement-climatique-complique-voire-invalide-les-efforts-damelioration-de-la-qualite-de-lair/}
+  \item Airparif, \og La prévision \fg{} (surveillance et vigilance qualité de
+        l'air). \url{https://www.airparif.fr/surveiller-la-pollution/la-prevision}
+  \item franceinfo, \og Pollution de l'air : les particules fines issues des
+        incendies, un risque pour la santé \fg{}.
+        \url{https://www.radiofrance.fr/franceinfo/podcasts/les-documents-franceinfo/pollution-de-l-air-les-particules-fines-issues-des-incendies-un-risque-pour-la-sante-7024700}
+  \item INRAE, \og Quelles menaces pour l'agriculture et l'alimentation ? \fg{}
+        (Doc.~7).
+        \url{https://www.inrae.fr/dossiers/changement-climatique-comment-faire-face-aux-nouveaux-risques/quelles-menaces-lagriculture-lalimentation}
+  \item INRAE, \emph{Sécheresse et agriculture : réduire la vulnérabilité de
+        l'agriculture à un risque} (synthèse, 72 p.).
+        \url{https://www.inrae.fr/sites/default/files/pdf/synthese-72-pages.pdf}
+  \item GIEC, \emph{Le changement climatique et l'eau}, document technique.
+        \url{https://www.ipcc.ch/site/assets/uploads/2018/03/climate-change-water-fr.pdf}
+  \item GIEC, \emph{Rapport de synthèse AR5}, résumé pour les décideurs,
+        figure SPM.5 (Doc.~11).
+        \url{https://www.ipcc.ch/site/assets/uploads/2018/02/AR5_SYR_FINAL_SPM_fr.pdf}
+  \item CDC Climat Recherche (I4CE), \emph{Les enjeux de l'adaptation aux
+        changements climatiques}, Étude Climat n°~21.
+        \url{https://www.i4ce.org/wp-content/uploads/2022/07/10-04-Etude-Climat-n%C2%B021-Les-enjeux-de-ladaptation-aux-changements-climatiques_CDC-Climat-Recherche-1.pdf}
+  \item GIEC, \emph{Réchauffement planétaire de 1,5~\degC}, résumé à
+        l'intention des décideurs.
+        \url{https://www.ipcc.ch/site/assets/uploads/sites/2/2019/09/SR15_Summary_Volume_french.pdf}
+\end{enumerate}
+
+\end{document}
